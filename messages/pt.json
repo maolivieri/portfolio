@@ -13,6 +13,10 @@
     "title3": "fullstack"
   },
   "projects": {
+    "redventures": {
+      "title": "Frontier / RedVentures",
+      "description": "Entrega de soluções web escaláveis para a Frontier, desenvolvidas com Next.js e Node.js. O trabalho inclui interfaces front-end performáticas, APIs back-end confiáveis, um ambiente de desenvolvimento assistido por IA com ferramentas e guardrails selecionados, além do foco em colaboração, qualidade de código, testes e performance."
+    },
     "miguel": {
       "title": "Miguel Veiculos",
       "description": "Miguel Veículos é um projeto que desenvolvi para uma concessionária, exibindo todos os veículos disponíveis com informações detalhadas, como preço, ano, modelo e características. O sistema inclui uma ferramenta de busca que permite filtrar os carros por critérios como faixa de preço, modelo, ano e cor, facilitando a busca pelo veículo ideal."
