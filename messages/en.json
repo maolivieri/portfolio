@@ -59,5 +59,49 @@
     "pause": "Pause the {label} demo",
     "demoOf": "Demo of {title}",
     "screenshotOf": "Screenshot of {title}"
+  },
+  "portfolio": {
+    "description": "Senior full-stack engineer with 7+ years of experience building software for Red Ventures, BMW Group and Bepoz. Based in Brazil, working remotely worldwide.",
+    "role": "Senior Full-Stack Engineer",
+    "overview": "Overview",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact",
+    "menu": "Menu",
+    "resume": "Resume",
+    "intro": "7+ years building web platforms, mobile apps and AI tools for engineering teams.",
+    "location": "Based in Brazil",
+    "remote": "Remote worldwide",
+    "cta": "Get in touch",
+    "clients": "Worked with",
+    "scroll": "Scroll to experience",
+    "present": "Present",
+    "rv": {
+      "summary": "I helped build a workflow where AI agents implement every ticket. Engineers review the code, run tests and make the final call.",
+      "detail": "At Frontier, I also built recommendations that match visitors with internet plans and explain each choice in plain language."
+    },
+    "bmw": {
+      "summary": "I built data tools used daily by around 3,000 BMW engineers on a platform that handles millions of requests a day.",
+      "detail": "I built a reusable data pipeline with Node.js streams and a GraphQL API that powers React dashboards for planning vehicle electronics."
+    },
+    "bepoz": {
+      "role": "Full-Stack Developer & Product Owner",
+      "summary": "I worked directly with universities, casinos, restaurants and the Navy, delivering around 200 ordering sites and 30 mobile apps.",
+      "detail": "In Melbourne, I moved from systems administration and project management into product ownership and development. I took client requirements through to release, including payments and point-of-sale integrations.",
+      "location": "Melbourne, Australia"
+    },
+    "selected": "Selected projects",
+    "harness": "An open-source toolkit that turns GitHub issues into tested pull requests. AI agents refine, implement and review the work. A person approves the merge.",
+    "gullie": "I built and launched a restaurant platform that connects online orders, point of sale, card payments, invoicing and iFood.",
+    "repo": "View on GitHub",
+    "demo": "Watch Gullie demo",
+    "close": "Close demo",
+    "talk": "Let’s talk",
+    "availability": "Based in Piracicaba, Brazil (UTC−3). I work across time zones and have the right to work in the EU.",
+    "copy": "Copy email address",
+    "copied": "Email copied",
+    "top": "Back to top",
+    "legacy": "Previous portfolio",
+    "details": "Technical details"
   }
 }

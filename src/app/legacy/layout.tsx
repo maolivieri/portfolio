@@ -13,6 +13,7 @@ const raleway = Harmattan({ subsets: ["latin"], variable: '--font-subtitle', wei
 const poppins = Yeseva_One({ subsets: ["latin"], variable: '--font-title', weight: '400', display: 'swap' });
 
 export const metadata: Metadata = {
+  robots: { index: false },
   title: "Matheus Olivieri — Fullstack software developer",
   description: "Portfolio of Matheus Olivieri, fullstack software developer working with TypeScript, React, Next.js, React Native and Node.js.",
   authors: [{ name: "Matheus Olivieri" }],

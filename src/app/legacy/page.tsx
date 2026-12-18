@@ -1,6 +1,6 @@
 import { Skills } from "@/app/(skills)";
-import { MainSection } from "./(main)";
-import { ProjectsSection } from "./(projects)";
+import { MainSection } from "../(main)";
+import { ProjectsSection } from "../(projects)";
 import styles from './page.module.scss';
 
 export default function Home() {

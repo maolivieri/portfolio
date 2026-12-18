@@ -59,5 +59,49 @@
     "pause": "Pausar a demonstração de {label}",
     "demoOf": "Demonstração de {title}",
     "screenshotOf": "Captura de tela de {title}"
+  },
+  "portfolio": {
+    "description": "Engenheiro de software full-stack sênior com mais de 7 anos de experiência em projetos para Red Ventures, BMW Group e Bepoz. Trabalho remotamente do Brasil.",
+    "role": "Engenheiro Full-Stack Sênior",
+    "overview": "Início",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "contact": "Contato",
+    "menu": "Menu",
+    "resume": "Currículo",
+    "intro": "Há mais de 7 anos desenvolvo plataformas web, apps e ferramentas de IA para equipes de engenharia.",
+    "location": "Brasil (UTC−3)",
+    "remote": "Trabalho remoto",
+    "cta": "Entre em contato",
+    "clients": "Trabalhei com",
+    "scroll": "Ver experiência",
+    "present": "Hoje",
+    "rv": {
+      "summary": "Ajudei a criar um fluxo em que agentes de IA implementam todas as tarefas. Os engenheiros revisam o código, testam e tomam a decisão final.",
+      "detail": "Na Frontier, também desenvolvi recomendações que identificam os planos de internet adequados a cada visitante e explicam o motivo de cada escolha."
+    },
+    "bmw": {
+      "summary": "Criei ferramentas de dados usadas diariamente por cerca de 3 mil engenheiros da BMW em uma plataforma que recebe milhões de requisições por dia.",
+      "detail": "Desenvolvi um pipeline reutilizável com streams do Node.js e uma API GraphQL que alimenta painéis em React para o planejamento de componentes eletrônicos dos veículos."
+    },
+    "bepoz": {
+      "role": "Desenvolvedor Full-Stack e Product Owner",
+      "summary": "Trabalhei diretamente com universidades, cassinos, restaurantes e a Marinha. Entreguei cerca de 200 sites de pedidos e 30 aplicativos móveis.",
+      "detail": "Em Melbourne, comecei na administração de sistemas e gestão de projetos. Como Product Owner e desenvolvedor, acompanhei os clientes da definição dos requisitos ao lançamento, incluindo integrações com pagamentos e pontos de venda.",
+      "location": "Melbourne, Austrália"
+    },
+    "selected": "Projetos em destaque",
+    "harness": "Kit de código aberto que transforma issues do GitHub em pull requests com testes. Agentes de IA refinam, implementam e revisam cada tarefa. Uma pessoa aprova o merge.",
+    "gullie": "Criei e lancei uma plataforma para restaurantes que integra pedidos online, ponto de venda, pagamentos por cartão, emissão de notas fiscais e iFood.",
+    "repo": "Ver no GitHub",
+    "demo": "Ver demonstração do Gullie",
+    "close": "Fechar demonstração",
+    "talk": "Vamos conversar",
+    "availability": "Moro em Piracicaba, Brasil (UTC−3). Trabalho em diferentes fusos horários e tenho autorização para trabalhar na União Europeia.",
+    "copy": "Copiar endereço de e-mail",
+    "copied": "E-mail copiado",
+    "top": "Voltar ao início",
+    "legacy": "Portfólio anterior",
+    "details": "Detalhes técnicos"
   }
 }
